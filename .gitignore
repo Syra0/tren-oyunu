@@ -1,0 +1,35 @@
+# Unity'nin kendi ürettiği klasörler
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Oyunun çıktısı
+/[Bb]uild/
+/[Bb]uilds/
+
+# Kod düzenleyicilerin dosyaları
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+
+# Hata ayıklama ve geçici dosyalar
+*.pdb
+*.mdb
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+mono_crash.*
+.DS_Store
+Thumbs.db
