@@ -1,0 +1,8 @@
+{
+    "name": "Game.Editor",
+    "rootNamespace": "TrenOyunu.EditorTools",
+    "references": ["Game.Simulation", "Game.Runtime", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false,
+    "noEngineReferences": false
+}
