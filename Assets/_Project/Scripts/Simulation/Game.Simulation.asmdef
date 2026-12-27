@@ -1,0 +1,8 @@
+{
+    "name": "Game.Simulation",
+    "rootNamespace": "TrenOyunu.Simulation",
+    "references": ["Game.Collections"],
+    "includePlatforms": [],
+    "autoReferenced": true,
+    "noEngineReferences": true
+}
