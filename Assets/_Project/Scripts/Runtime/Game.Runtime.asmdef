@@ -1,0 +1,7 @@
+{
+    "name": "Game.Runtime",
+    "rootNamespace": "TrenOyunu.Runtime",
+    "references": ["Game.Collections", "Game.Simulation", "Unity.InputSystem", "Unity.TextMeshPro", "UnityEngine.UI"],
+    "autoReferenced": true,
+    "noEngineReferences": false
+}
